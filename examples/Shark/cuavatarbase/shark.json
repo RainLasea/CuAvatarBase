@@ -1,0 +1,54 @@
+{
+  "id": "example.cu:shark",
+  "name": "example.cu.shark.name",
+  "description": "example.cu.shark.description",
+  "quirks": "example.cu.shark.quirks",
+  "asset_folder": "illustrations",
+  "features": {
+    "base_character": "Experiment",
+    "portrait": "shark.png",
+    "outline": "shark_outline.png",
+    "skills": [11, 10, 8],
+    "skill_gain": [1.0, 1.1, 1.0],
+    "unlocked": true,
+    "vanilla_traits": {
+      "water_shaking": false,
+      "growling": false,
+      "unpalatable_food_tolerance": true,
+      "gun_handling": true
+    },
+    "fur": false,
+    "gills": true,
+    "gill_liquids": [1, 2, 5],
+    "sweating": false,
+    "wetness_mood": 0.08,
+    "wetness_cooling_multiplier": 0.15,
+    "insulation_multiplier": 1.25,
+    "drying_rate": 0.04,
+    "water_temperature_adaptation": {
+      "target": 37,
+      "strength": 0.03,
+      "liquids": [1, 2, 5]
+    },
+    "status_effects": [
+      {
+        "quirks": "example.cu.shark.dry_skin",
+        "when": { "wetness": { "below": 25 } },
+        "rates": { "skin_health": -0.002 },
+        "skin_healing_multiplier": 0
+      },
+      {
+        "when": { "liquid_type": { "one_of": [1, 2, 5] } },
+        "multipliers": { "movement": 1.1 }
+      },
+      {
+        "when": { "ambient_temperature": { "below": 10 } },
+        "multipliers": { "cold_response": 1.8, "hunger": 1.15 }
+      },
+      {
+        "when": { "liquid_type": { "one_of": [3, 4, 6, 7] } },
+        "multipliers": { "water_wetting": 0 }
+      }
+    ]
+  }
+}

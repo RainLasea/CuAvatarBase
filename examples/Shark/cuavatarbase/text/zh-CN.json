@@ -1,0 +1,6 @@
+{
+  "example.cu.shark.name": "[SAW-103] “Shark”",
+  "example.cu.shark.description": "[生物分类] —— “鱼科”\n[临行之言] —— “下面有水，对吧？”\n[成功几率] —— “待评估”\n[备注] —— “地板又湿了。”",
+  "example.cu.shark.dry_skin": "[水生皮肤] —— 你的皮肤在干燥时会逐渐受损，重新湿润后才能自行愈合。",
+  "example.cu.shark.quirks": "[游泳适应] —— 你在水中移动得更快。\n[抗寒体质] —— 你更能抵御寒冷，但低温会让你消耗更多食物。长时间浸在冷水中仍可能失温。"
+}

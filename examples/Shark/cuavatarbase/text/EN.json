@@ -1,0 +1,6 @@
+{
+  "example.cu.shark.name": "[SAW-103] \"Shark\"",
+  "example.cu.shark.description": "[FAMILY] \"Selachian\"\n[CALLOUT_QUOTE] \"There's water down there, right?\"\n[SUCCESS_PREDICTION] \"Pending\"\n[NOTES] \"The floor's wet again.\"",
+  "example.cu.shark.dry_skin": "[AQUATIC_SKIN] - Your skin gradually deteriorates when dry and cannot heal on its own until wet again.",
+  "example.cu.shark.quirks": "[STRONG_SWIMMER] - You move faster in water.\n[COLD_ADAPTED] - You tolerate the cold better, but need more food in low temperatures. Staying in cold water too long can still leave you hypothermic."
+}
